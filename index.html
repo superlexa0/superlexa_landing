@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Superlexa — Learn Languages by Reading Stories</title>
+  <meta name="description"
+        content="Enjoy gripping stories and novels in the language you want to learn. Start with a 3-day free trial, then $10/month." />
+  <meta name="theme-color" content="#0a0f1a" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Superlexa — Learn Languages by Reading Stories" />
+  <meta property="og:description"
+        content="No drills. No flashcards. Just enjoyable stories. Start with a 3-day free trial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://superlexa.com" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="container topbar__inner">
+    <span>Start with a <strong>3-day free trial</strong>, then <strong>$10/month</strong>. Cancel anytime.</span>
+    <a class="topbar__link" href="#pricing">View pricing</a>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header__inner">
+
+    <a class="brand" href="#top">
+      <img src="logo.svg" alt="Superlexa" class="brand__logo">
+    </a>
+
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#features">What you get</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="btn btn--ghost" href="/login">Log In</a>
+      <a class="btn btn--primary" href="#pricing">Start free trial</a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <h1>Learn a Language by Reading Stories You Actually Enjoy</h1>
+        <p class="lead">
+          Enjoy gripping stories and novels in the language you want to learn and let it sink in naturally.
+          No drills, no stress — just immerse, enjoy, and let your brain handle the rest.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#pricing">Start 3-day free trial</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section">
+    <div class="container pricing--single">
+
+      <div class="priceCard priceCard--featured">
+        <h2>$10 / month</h2>
+        <div class="trialLine">Includes 3-day free trial</div>
+
+        <ul class="list">
+          <li>Full story library access</li>
+          <li>Optional sentence support</li>
+          <li>Built-in audio</li>
+          <li>Auto progress saving</li>
+          <li>Email support</li>
+          <li>Cancel anytime</li>
+        </ul>
+
+        <a class="btn btn--primary btn--full" href="/checkout">Start 3-day free trial</a>
+
+        <p class="fineprint">
+          3-day free trial, then $10/month. Cancel anytime.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section id="support" class="section">
+    <div class="container">
+      <h2>Contact & Support</h2>
+      <p>Email us at:</p>
+      <p><strong>support@superlexa.com</strong></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    © <span id="year"></span> Superlexa • support@superlexa.com
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
